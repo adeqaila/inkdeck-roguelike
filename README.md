@@ -11,7 +11,9 @@ warm-up: at node 8/12 the parchment ink map across the top is already 67% reveal
 Ink Knight is down to 9/72 HP with 4 Block, and three foes — Ink Imp, Void Cultist and
 Boss 2 Voidshift — telegraph 8 + 9 + 14 = 31 damage incoming in three huge intent
 banners. The hand below holds the answer (Aegis Page, Ink Surge, Ink Cleave, Second Wind,
-Frost Glyph) beside the energy orb and END TURN button. Click a foe to target it, play
+Frost Glyph) beside the energy orb and END TURN button. Every card played fills the
+INK METER vial beside the knight (7/10 on frame one); at 10 it detonates as INK BURST
+for 6 damage to all foes, so even a block or heal turn races the meter. Click a foe to target it, play
 cards from a real hand (attack all, block, draw, heal, energy, burn, weak), end your turn
 and take every telegraphed hit, then draft 1 of 3 cards after every victory: a 19-card
 starting deck plus 11 drafts reaches exactly 30 cards. Three explicit bosses guard nodes
