@@ -1,8 +1,8 @@
 # inkdeck-roguelike
 
-[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder.svg)](https://make.fun/?utm_source=github&utm_medium=readme)
-[![rank](https://make.fun/badge/rank.svg)](https://make.fun/?utm_source=github&utm_medium=readme)
-[![reward](https://make.fun/badge/reward.svg)](https://make.fun/?utm_source=github&utm_medium=readme)
+[![Roguelike deckbuilder game](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![Rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/adeqaila/inkdeck-roguelike/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![Reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/adeqaila/inkdeck-roguelike/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 **INKDECK ROGUELIKE — Draft 30 Cards · Reveal 12 Ink Nodes · Slay 3 Bosses · 100% Map**
 
@@ -10,7 +10,7 @@ A parchment roguelike deckbuilder. Frame one is live combat: a big Ink Knight he
 big marked foe, enemy intent and HP are labelled in full, and the 12-node ink map across the
 top inks node by node toward the crowned boss gate. Play cards from a real hand (attack,
 block, draw, heal, energy, burn, weak), end your turn and take the telegraphed hit, then
-draft 1 of 3 cards after every victory as your deck grows toward 30. HUD numbers stay in
+draft 1 of 3 cards after every victory: a 19-card starting deck plus 11 drafts reaches exactly 30 cards. Three explicit bosses guard nodes 4, 8 and 12 (Seal Warden, Voidshift, Sealbreaker), crowned on the ink map. HUD numbers stay in
 sync: node x/12, map inked %, HP, energy, block, gold, score, deck/hand/discard counts.
 
 ## Run it
