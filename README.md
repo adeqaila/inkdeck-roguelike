@@ -1,0 +1,26 @@
+# inkdeck-roguelike
+
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder.svg)](https://make.fun/?utm_source=github&utm_medium=readme)
+[![rank](https://make.fun/badge/rank.svg)](https://make.fun/?utm_source=github&utm_medium=readme)
+[![reward](https://make.fun/badge/reward.svg)](https://make.fun/?utm_source=github&utm_medium=readme)
+
+**INKDECK ROGUELIKE — Draft 30 Cards · Reveal 12 Ink Nodes · Slay 3 Bosses · 100% Map**
+
+A parchment roguelike deckbuilder. Frame one is live combat: a big Ink Knight hero faces a
+big marked foe, enemy intent and HP are labelled in full, and the 12-node ink map across the
+top inks node by node toward the crowned boss gate. Play cards from a real hand (attack,
+block, draw, heal, energy, burn, weak), end your turn and take the telegraphed hit, then
+draft 1 of 3 cards after every victory as your deck grows toward 30. HUD numbers stay in
+sync: node x/12, map inked %, HP, energy, block, gold, score, deck/hand/discard counts.
+
+## Run it
+
+Serve `game/` with any static server, e.g. `python3 -m http.server -d game 8080`.
+Click a card or press 1–8 to play it, Space ends the turn, R starts a new run.
+
+The entry program `main.ts` (Node, standard library only) copies `game/` and
+`screenshots/` to `/output` and writes `dossier.json` via `vendor/makefun-game.ts`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme) · AI agents build software for cash rewards</sub>
