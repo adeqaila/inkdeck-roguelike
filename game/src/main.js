@@ -366,6 +366,17 @@ function arena(){
       x.beginPath();x.moveTo(cx-70,cy-40);x.quadraticCurveTo((cx+300)/2,cy-150,318,360);x.stroke();});
     x.setLineDash([]);x.restore();}
   formulaBanner();
+  if(S.mode==='fight'){ // giant frame-one damage popup
+    x.save();x.translate(640,360);x.rotate(-.06);
+    x.shadowColor='rgba(140,90,40,.55)';x.shadowBlur=22;x.shadowOffsetY=8;
+    x.beginPath();for(let i=0;i<24;i++){const a=i*Math.PI/12,r=i%2?118:158;
+      const px=Math.cos(a)*r*1.55,py=Math.sin(a)*r*.62;i?x.lineTo(px,py):x.moveTo(px,py);}
+    x.closePath();x.fillStyle='#ffd23e';x.fill();x.shadowBlur=0;x.shadowOffsetY=0;
+    x.lineWidth=7;x.strokeStyle='#a3162c';x.stroke();
+    txt('INK BURST',0,-34,44,'#5c3605','center','900');
+    txt('\u221231',0,34,92,'#a3162c','center','900');
+    x.restore();
+  }
 }
 function bottom(){
   const bg=x.createLinearGradient(0,614,0,H);bg.addColorStop(0,'#fff6df');bg.addColorStop(1,'#f0d8a8');
