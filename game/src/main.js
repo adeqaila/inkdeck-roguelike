@@ -180,7 +180,7 @@ function inkMap(){
     x.beginPath();x.arc(a,yy,boss?21:16,0,7);
     x.fillStyle=i<S.node?'#8e1224':i===S.node?'#d92b3a':'#fff6dd';x.fill();
     x.lineWidth=3;x.strokeStyle=boss?'#8a5a12':'#5c3605';x.stroke();
-    txt(boss?'♛':String(i),a,yy+1,boss?24:17,i<=S.node?'#fff':'#5c3605','center','700','"DejaVu Sans",sans-serif');
+    txt(boss?'♛':String(i),a,yy+1,boss?24:19,i<=S.node?'#fff':'#5c3605','center','900');
     if(boss)txt(String(i),a,yy+30,12,'#8e1224','center','900');
     if(i===S.node){txt('▼ YOU HERE',a,yy-34,14,'#8e1224','center','900');}
     
@@ -312,20 +312,20 @@ function hpBar(a,b,w,frac,label,fill){
   if(frac>0){rr(a+3,b+3,(w-6)*Math.max(0,Math.min(1,frac)),20,10);x.fillStyle=fill;x.fill();}
   txt(label,a+w/2,b+14,16,'#fff','center','900');
 }
-const FOE_POS=[[592,428,1.08],[822,432,1.14],[1062,422,1.18]];
+const FOE_POS=[[592,424,1.14],[822,428,1.2],[1062,418,1.24]];
 function formulaBanner(){
   if(S.mode!=='fight')return;
   const parts=S.foes.filter(f=>f.hp>0).map(f=>Math.max(0,f.intent-(f.weak?3:0)));
   const total=incoming(), through=total-S.block;
   x.save();x.shadowColor='rgba(140,90,40,.5)';x.shadowBlur=18;x.shadowOffsetY=6;
-  rr(318,140,584,76,18);x.fillStyle='#fffdf4';x.fill();x.restore();
-  rr(318,140,584,76,18);x.lineWidth=5;x.strokeStyle=RED;x.stroke();
-  txt(parts.join(' + ')+' = '+total+' DAMAGE',610,169,42,'#a3162c','center','900');
+  rr(298,138,624,80,18);x.fillStyle='#fffdf4';x.fill();x.restore();
+  rr(298,138,624,80,18);x.lineWidth=6;x.strokeStyle=RED;x.stroke();
+  txt(parts.join(' + ')+' = '+total+' DAMAGE',610,168,47,'#a3162c','center','900');
   txt(total+' \u2212 '+S.block+' BLOCK = '+through+(through>S.hp?'  >  '+S.hp+' HP \u2014 LETHAL':'  \u2264  '+S.hp+' HP \u2014 SURVIVABLE'),
-      610,201,21,'#5c3605','center','900');
+      610,202,22,'#5c3605','center','900');
 }
 function arena(){
-  hero(198,412,1.14);
+  hero(198,408,1.2);
   pill(100,518,208,26,'rgba(58,36,16,.92)','#c9920e');
   txt('YOU \u00b7 INK KNIGHT',204,532,16,'#fff3d6','center','900');
   hpBar(74,544,260,S.hp/S.maxHp,'HP '+Math.max(0,S.hp)+' / '+S.maxHp,S.hp<=12?RED:'#2e9e6b');
